@@ -1,4 +1,4 @@
-# Klimblix- AI & ML Bootcamp
+# Klimbix- AI & ML Bootcamp
 My work from the 12-week AI & ML bootcamp.
 
 ## Week 1:Python Basics 
